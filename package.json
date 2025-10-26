@@ -1,0 +1,23 @@
+{
+  "name": "odin-recursion",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx nodemon",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/detierrez/odin-recursion.git"
+  },
+  "author": "detierrez",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/detierrez/odin-recursion/issues"
+  },
+  "homepage": "https://github.com/detierrez/odin-recursion#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
